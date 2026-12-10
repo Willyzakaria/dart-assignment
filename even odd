@@ -1,0 +1,19 @@
+void main() {
+  stdout.write('Enter a number: ');
+  final input = stdin.readLineSync();
+  final number = int.tryParse(input ?? '');
+
+  if (number == null) {
+    print('Please enter a valid whole number.');
+    return;
+  }
+
+  print('$number is ${number.isEven ? 'even' : 'odd'}.');
+
+  print('Even numbers between 1 and 100:');
+  for (var i = 1; i <= 100; i++) {
+    if (i.isEven) {
+      print(i);
+    }
+  }
+}
